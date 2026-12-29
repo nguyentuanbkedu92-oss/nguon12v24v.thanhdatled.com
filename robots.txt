@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nguon12v24v.thanhdatled.com/sitemap.xml
